@@ -2,7 +2,7 @@
 
 **Name:** Owusu kelvin Lawson
 **Student ID:** 22453052 
-**Repository:** https://github.com/YOUR_USERNAME/dcit201-assignment1-java-YOUR_STUDENT_ID
+**Repository:** https://github.com/k-dot-1/dcit201-assignment1-java-22453052.git
 
 ## Question 1: Encapsulation
 
@@ -37,7 +37,7 @@ Ama Mensah (024****567): GHS 9190.00
 Kofi Boateng (020****543): GHS 300.00
 ```
 
-### In your README
+### In my README
 **Why no `setBalance()` or `getPin()`?** The balance should only change through `deposit`, `withdraw` and `transfer`, which check the rules. A `setBalance()` would let any code skip those checks. A `getPin()` would let any code read the PIN and use it to withdraw money. The class only needs to compare a PIN, never to hand it out.
 
 **If `balance` were public:** other code could write `wallet.balance = 1000000;` or set it to a negative number. No PIN, daily limit or transaction count would apply.
@@ -72,7 +72,7 @@ Reg: GW-5555-25 | Capacity: 30 | Company: VIP | Wi-Fi: Yes
 Fare for 20 km: GHS 75.00
 ```
 
-### In your README
+### In my README
 ```
 Vehicle
 ├── Trotro
@@ -124,7 +124,7 @@ Kwame Ofori is on a fixed amount
 H005 | Adwoa Sarpong | Hourly | GHS 2000.00
 ```
 
-### In your README
+### In my README
 **Compile-time polymorphism** (method overloading): the two `calculateBonus` methods in `Payroll`. The compiler picks one by looking at the arguments.
 
 **Run-time polymorphism** (method overriding): `calculatePay()` and `getRole()` are overridden in the subclasses. Calls in `toString()` and `totalPayroll()` run the version belonging to the actual object.
@@ -156,7 +156,7 @@ SMS to 0209876543 scheduled for 2027-01-15 09:00
 Email to student@st.ug.edu.gh scheduled for 2027-01-15 09:00
 ```
 
-### In your README
+### In my README
 I added this line to `main`:
 ```java
 Notification n = new Notification("0241234567", "Hi");
