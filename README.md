@@ -1,7 +1,7 @@
 # DCIT 201 Assignment 1: Object-Oriented Programming in Java
 
-**Name:** YOUR FULL NAME  
-**Student ID:** YOUR_STUDENT_ID  
+**Name:** Owusu kelvin Lawson
+**Student ID:** 22453052 
 **Repository:** https://github.com/YOUR_USERNAME/dcit201-assignment1-java-YOUR_STUDENT_ID
 
 ## Question 1: Encapsulation
